@@ -1,0 +1,6 @@
+USER       PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         1  0.0  0.0  11176  1128 ?        Ssl  21:47   0:00 /init
+root         8  0.0  0.0  11160   644 ?        Sl   21:47   0:00 plan9 --control-socket 6 --log-level 4 --server-fd 7 --pipe-fd 9 --socket-path /mnt/c/Users/CW/AppData/Local/Packages/CanonicalGroupLimited.Ubuntu22.04LTS_79rhkp1fndgsc/LocalState/fsserver --log-truncate
+root        11  0.0  0.0  11176   572 tty1     Ss   21:47   0:00 /init
+mahakli+    12  0.0  0.0  14292  3900 tty1     S    21:47   0:00 -bash
+mahakli+    71  0.0  0.0  15524  1948 tty1     R    22:00   0:00 ps aux

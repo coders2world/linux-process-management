@@ -1,0 +1,16 @@
+ [ - ]  apparmor
+ [ - ]  console-setup.sh
+ [ - ]  cron
+ [ - ]  dbus
+ [ + ]  irqbalance
+ [ - ]  keyboard-setup.sh
+ [ - ]  kmod
+ [ - ]  procps
+ [ - ]  rsync
+ [ - ]  screen-cleanup
+ [ + ]  ssh
+ [ - ]  udev
+ [ - ]  ufw
+ [ - ]  unattended-upgrades
+ [ - ]  uuidd
+ [ - ]  x11-common

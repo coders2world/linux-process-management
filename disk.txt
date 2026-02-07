@@ -1,0 +1,13 @@
+Filesystem      Size  Used Avail Use% Mounted on
+rootfs          119G  117G  2.0G  99% /
+none            119G  117G  2.0G  99% /dev
+none            119G  117G  2.0G  99% /run
+none            119G  117G  2.0G  99% /run/lock
+none            119G  117G  2.0G  99% /run/shm
+none            119G  117G  2.0G  99% /run/user
+tmpfs           119G  117G  2.0G  99% /sys/fs/cgroup
+C:\             119G  117G  2.0G  99% /mnt/c
+D:\              49G   44G  5.0G  90% /mnt/d
+E:\             139G   94G   46G  68% /mnt/e
+F:\              49G  1.3M   49G   1% /mnt/f
+G:\             139G   69G   71G  50% /mnt/g
